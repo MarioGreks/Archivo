@@ -4,8 +4,19 @@
 // Pie de la foto: "Versión X" si hay version; si no, nota (opcional) o dominio.
 // licencia: opcional, el nombre corto de la licencia del repositorio (MIT, GPL-3.0…); sale en la ficha.
 // Fecha de la última subida (la actualiza /subir-archivo); sale en el pie.
-window.ACTUALIZADO = "2026-11-27";
+window.ACTUALIZADO = "2026-11-28";
 window.PROYECTOS = [
+  {
+    tipo: "app", version: "1.0.0", plataformas: ["Android"],
+    titulo: "Al Gramo",
+    resumen: "Planifica el menú de la semana, haz la lista de la compra al gramo con precios reales y comparte la nevera con tu familia.",
+    estado: "En desarrollo", licencia: "MIT",
+    imagen: "img/algramo.svg", guia: "guias/algramo.pdf",
+    enlaces: [
+      { texto: "Descargar para Android", href: "https://github.com/MarioGreks/al-gramo/releases/latest/download/Al-Gramo.apk", principal: true, peso: "139 MB" },
+      { texto: "Ver en GitHub", href: "https://github.com/MarioGreks/al-gramo" }
+    ]
+  },
   {
     tipo: "app", version: "0.9.1", plataformas: ["Windows 10/11"],
     titulo: "Proyecto Alejandría",

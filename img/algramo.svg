@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none" stroke="#2b2418" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="tramaA" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#2b2418" stroke-width="1" opacity="0.55"/>
+    </pattern>
+    <pattern id="tramaR" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#8f3a28" stroke-width="1.3" opacity="0.8"/>
+    </pattern>
+  </defs>
+
+  <!-- lista de la compra -->
+  <path d="M40 58 C100 54 160 60 214 56 C217 130 215 220 217 306 C160 310 100 304 42 308 C38 220 42 130 40 58 Z" stroke-width="2.4"/>
+  <path d="M40 58 C46 50 60 46 74 50 M214 56 C208 48 196 46 184 50" stroke-width="1.6"/>
+  <path d="M62 82 C100 80 140 84 190 81" stroke-width="2.6"/>
+  <path d="M60 110 l14 0 l0 14 l-14 0 Z M62 114 l9 8 M74 108 l-12 18" stroke="#8f3a28" stroke-width="2"/>
+  <path d="M86 118 C120 116 150 119 190 117" stroke-width="1.6"/>
+  <path d="M84 118 C120 112 150 122 192 116" stroke="#8f3a28" stroke-width="1.4" opacity="0.8"/>
+  <path d="M60 150 l14 0 l0 14 l-14 0 Z M62 154 l9 8 M74 148 l-12 18" stroke="#8f3a28" stroke-width="2"/>
+  <path d="M86 158 C116 156 146 160 176 157" stroke-width="1.6"/>
+  <path d="M84 158 C116 152 146 162 178 156" stroke="#8f3a28" stroke-width="1.4" opacity="0.8"/>
+  <path d="M60 190 l14 0 l0 14 l-14 0 Z M62 194 l9 8 M74 188 l-12 18" stroke="#8f3a28" stroke-width="2"/>
+  <path d="M86 198 C120 196 150 200 188 197" stroke-width="1.6"/>
+  <path d="M84 198 C120 192 150 202 190 196" stroke="#8f3a28" stroke-width="1.4" opacity="0.8"/>
+  <path d="M60 230 l14 0 l0 14 l-14 0 Z"/>
+  <path d="M86 238 C112 236 140 240 168 237" stroke-width="1.6"/>
+  <path d="M60 268 l14 0 l0 14 l-14 0 Z"/>
+  <path d="M86 276 C110 274 130 278 152 275" stroke-width="1.6"/>
+  <path d="M52 296 l150 -2" stroke-width="1" opacity="0.4"/>
+
+  <!-- carrito -->
+  <path d="M46 346 L76 348 L96 420 L194 418" stroke-width="2.4"/>
+  <path d="M82 364 C120 360 170 362 214 358 L196 410 C160 414 120 412 98 414 Z" fill="url(#tramaA)" opacity="0.5" stroke="none"/>
+  <path d="M82 364 C120 360 170 362 214 358 L196 410 C160 414 120 412 98 414 Z"/>
+  <path d="M112 363 l8 50 M142 362 l4 50 M172 360 l-2 50" stroke-width="1.2" opacity="0.7"/>
+  <path d="M90 388 C130 386 170 388 205 384" stroke-width="1.2" opacity="0.7"/>
+  <circle cx="112" cy="438" r="10" stroke-width="2.2"/><circle cx="112" cy="438" r="3" fill="#2b2418"/>
+  <circle cx="182" cy="436" r="10" stroke-width="2.2"/><circle cx="182" cy="436" r="3" fill="#2b2418"/>
+  <path d="M104 422 L112 428 M188 420 L182 426" stroke-width="1.6"/>
+  <!-- cosas en el carrito -->
+  <path d="M130 360 C124 340 140 326 152 336 C162 326 176 340 168 358" stroke="#8f3a28" stroke-width="2"/>
+  <path d="M152 336 C152 328 156 322 162 320" stroke-width="1.6"/>
+
+  <!-- Pucherito: olla de barro con tapa, gorro de chef y pañuelo atado al borde -->
+  <!-- cuerpo de la olla -->
+  <path d="M268 300 C266 342 270 388 300 406 C322 418 358 418 380 406 C410 388 414 342 412 300 Z" fill="url(#tramaA)" opacity="0.4" stroke="none"/>
+  <path d="M268 300 C266 342 270 388 300 406 C322 418 358 418 380 406 C410 388 414 342 412 300" stroke-width="2.6"/>
+  <path d="M396 312 C402 340 400 370 388 392" stroke-width="1.2" opacity="0.6"/>
+  <!-- asas -->
+  <path d="M268 316 C248 312 242 334 258 340 C262 342 266 341 268 338" stroke-width="2.4"/>
+  <path d="M412 316 C432 312 438 334 422 340 C418 342 414 341 412 338" stroke-width="2.4"/>
+  <!-- pañuelo atado bajo el borde, con el nudo a un lado -->
+  <path d="M268 288 C300 294 380 294 412 288 L412 300 C380 306 300 306 268 300 Z" fill="url(#tramaR)" stroke="#8f3a28" stroke-width="2"/>
+  <path d="M390 302 l-8 22 l13 -7 Z M399 302 l11 19 l-13 -4 Z" stroke="#8f3a28" stroke-width="1.8"/>
+  <path d="M390 300 c0 -5 9 -5 9 0 c0 5 -9 5 -9 0 Z" stroke="#8f3a28" stroke-width="1.8"/>
+  <!-- borde de la olla -->
+  <path d="M262 268 C300 264 380 264 418 268 C420 275 419 281 417 287 C380 291 300 291 263 287 C261 281 261 274 262 268 Z" stroke-width="2.4"/>
+  <path d="M276 274 C310 272 350 272 384 273" stroke-width="1.2" opacity="0.6"/>
+  <!-- tapa -->
+  <path d="M270 268 C296 244 384 244 410 268" stroke-width="2.4"/>
+  <path d="M286 260 C306 250 330 248 350 248" stroke-width="1.2" opacity="0.6"/>
+  <!-- cara -->
+  <path d="M314 344 c0 -6 8 -6 8 0 c0 6 -8 6 -8 0 Z M358 344 c0 -6 8 -6 8 0 c0 6 -8 6 -8 0 Z" fill="#2b2418" stroke-width="1.4"/>
+  <path d="M310 332 c6 -4 12 -4 16 -1 M354 331 c4 -3 10 -3 16 1" stroke-width="1.6"/>
+  <path d="M322 362 C332 374 350 374 358 362" stroke-width="2.4"/>
+  <path d="M298 356 l10 -2 M372 354 l10 2" stroke="#8f3a28" stroke-width="2" opacity="0.8"/>
+  <!-- gorro de chef sobre la tapa -->
+  <path d="M308 250 C308 244 308 238 309 232 C324 235 356 235 371 232 C372 238 372 244 372 250" stroke-width="2.4"/>
+  <path d="M310 242 C326 245 354 245 370 242" stroke-width="1.2" opacity="0.7"/>
+  <path d="M309 232 C292 232 286 208 302 200 C302 184 326 176 338 188 C348 172 378 176 380 194 C398 196 402 224 371 232" stroke-width="2.4"/>
+  <path d="M328 192 C324 206 326 218 330 230 M354 190 C358 206 356 218 352 230" stroke-width="1.2" opacity="0.7"/>
+  <path d="M294 214 C294 206 300 202 306 204" stroke-width="1.2" opacity="0.6"/>
+  <!-- vapor que sale por la tapa -->
+  <path d="M276 250 C266 238 284 232 276 218 C270 208 280 200 286 196" stroke-width="1.6" opacity="0.7"/>
+  <path d="M410 252 C402 242 418 236 410 226" stroke-width="1.4" opacity="0.6"/>
+  <!-- cuchara de palo -->
+  <path d="M250 392 C262 372 270 352 276 334" stroke-width="2.6"/>
+  <path d="M248 396 c-8 6 -4 16 4 14 c6 -2 6 -10 -4 -14 Z" fill="url(#tramaA)" stroke-width="1.6"/>
+
+  <!-- nevera entreabierta -->
+  <path d="M478 56 C520 52 566 58 596 54 C600 160 598 300 600 410 C560 414 520 408 480 412 C476 300 480 160 478 56 Z" stroke-width="2.6"/>
+  <path d="M482 100 C520 98 560 102 597 98" stroke-width="1.6"/>
+  <path d="M488 112 C522 110 560 114 590 112 M488 232 C522 230 560 234 590 232 M488 322 C522 320 560 324 590 322" stroke-width="1.8"/>
+  <path d="M490 114 L588 114 L588 404 L490 404 Z" fill="url(#tramaA)" opacity="0.14" stroke="none"/>
+  <!-- puerta abierta -->
+  <path d="M478 56 L438 70 C436 160 438 300 440 396 L480 412" stroke-width="2.6"/>
+  <path d="M438 70 L438 396" stroke-width="1" opacity="0.4"/>
+  <path d="M446 150 l0 56" stroke-width="3.2"/>
+  <path d="M458 120 C464 122 466 126 466 132 M458 280 C462 282 464 288 464 294" stroke-width="1.4" opacity="0.6"/>
+  <!-- contenido -->
+  <path d="M512 218 C502 196 522 186 532 196 C544 186 556 204 546 218 C536 224 522 224 512 218 Z" stroke="#8f3a28" stroke-width="2"/>
+  <path d="M530 196 C530 188 534 184 538 182" stroke-width="1.6"/>
+  <path d="M558 220 l0 -34 c0 -6 12 -6 12 0 l0 34 Z M561 186 l6 0" fill="url(#tramaA)" stroke-width="1.8"/>
+  <path d="M500 306 l34 -2 l-4 -16 l-30 4 Z M504 290 l20 -4" fill="url(#tramaR)" stroke="#8f3a28" stroke-width="1.8"/>
+  <path d="M548 310 l32 0 l0 -22 C568 286 556 290 548 298 Z" stroke-width="1.8"/>
+  <path d="M556 300 l1 0 M568 296 l1 0 M566 304 l1 0" stroke-width="3"/>
+  <path d="M498 396 C498 380 520 380 520 396 Z M526 396 C526 376 552 376 552 396 Z M558 396 C558 384 580 384 580 396 Z" fill="url(#tramaA)" stroke-width="1.8"/>
+  <path d="M508 140 l60 0 l0 -14 l-60 0 Z M520 126 l0 14 M532 126 l0 14 M544 126 l0 14 M556 126 l0 14" stroke-width="1.4" opacity="0.8"/>
+
+  <!-- detalles -->
+  <path d="M232 100 l0 10 M227 105 l10 0" stroke-width="1.4"/>
+  <path d="M428 120 l0 8 M424 124 l8 0" stroke-width="1.4"/>
+  <circle cx="240" cy="190" r="2"/><circle cx="440" cy="440" r="2"/><circle cx="260" cy="448" r="2"/>
+  <path d="M250 436 C290 442 390 442 430 436" stroke-width="1.2" opacity="0.5" stroke-dasharray="3 8"/>
+</svg>
