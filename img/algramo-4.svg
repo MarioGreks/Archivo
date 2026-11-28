@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none" stroke="#2b2418" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="tramaA" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#2b2418" stroke-width="1" opacity="0.55"/>
+    </pattern>
+    <pattern id="tramaR" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#8f3a28" stroke-width="1.3" opacity="0.8"/>
+    </pattern>
+  </defs>
+
+  <!-- nevera -->
+  <path d="M96 60 C140 56 196 62 240 58 C244 150 242 300 246 420 C200 424 140 418 98 422 C94 300 98 150 96 60 Z" stroke-width="2.4"/>
+  <path d="M98 190 C140 194 200 188 244 192" stroke-width="2"/>
+  <path d="M122 100 l0 54 M122 220 l0 80" stroke-width="3.2"/>
+  <path d="M190 100 C206 100 216 110 216 124" stroke-width="1.4" opacity="0.6"/>
+  <path d="M104 424 l10 14 M236 422 l10 14" stroke-width="2"/>
+  <path d="M100 60 C140 56 196 62 240 58 L244 190 C200 188 140 194 98 190 Z" fill="url(#tramaA)" stroke="none" opacity="0.22"/>
+
+  <!-- comida dentro (dibujada al lado, como en un boceto) -->
+  <circle cx="170" cy="260" r="16"/>
+  <path d="M154 330 C160 316 184 316 190 330 L188 366 C176 372 166 372 156 366 Z"/>
+  <path d="M158 336 l30 0 M158 346 l30 0" stroke-width="1.2" opacity="0.6"/>
+
+  <!-- móvil haciendo foto -->
+  <g transform="rotate(-8 400 250)">
+    <path d="M330 96 C360 92 410 94 440 98 C446 190 444 330 440 410 C410 414 360 412 332 408 C326 330 328 190 330 96 Z" stroke-width="2.6"/>
+    <path d="M344 122 C372 120 404 120 430 124 C432 190 432 300 430 372 C404 376 372 374 344 372 C342 300 342 190 344 122 Z" stroke-width="1.6"/>
+    <path d="M352 140 C374 138 400 138 422 142 C424 200 424 290 422 350 C400 354 374 352 352 350 C350 290 350 200 352 140 Z" fill="url(#tramaA)" stroke="none" opacity="0.35"/>
+    <circle cx="385" cy="108" r="3.5"/>
+    <path d="M370 390 C380 392 392 392 402 390" stroke-width="1.6"/>
+    <!-- visor con esquinas rojas -->
+    <path d="M362 160 l0 -14 l14 0 M410 146 l14 0 l0 14 M424 330 l0 14 l-14 0 M376 344 l-14 0 l0 -14" stroke="#8f3a28" stroke-width="2.4"/>
+  </g>
+
+  <!-- destello de la cámara -->
+  <path d="M300 130 l-16 -14 M296 160 l-24 -2 M302 100 l-6 -20" stroke="#8f3a28" stroke-width="2"/>
+
+  <!-- micrófono al lado -->
+  <g transform="rotate(10 540 250)">
+    <path d="M520 168 C520 144 560 144 560 168 L560 236 C560 262 520 262 520 236 Z" stroke-width="2.4"/>
+    <path d="M524 190 C536 194 548 188 558 192 M524 208 C536 212 548 206 558 210 M524 226 C536 230 548 224 558 228" stroke-width="1.2" opacity="0.7"/>
+    <path d="M520 168 C520 144 560 144 560 168 L560 236 C560 262 520 262 520 236 Z" fill="url(#tramaR)" stroke="none" opacity="0.4"/>
+    <path d="M504 220 C504 290 576 290 576 220" stroke-width="2.2"/>
+    <path d="M540 282 l0 38 M516 322 l48 0" stroke-width="2.2"/>
+  </g>
+
+  <!-- ondas de voz -->
+  <path d="M584 170 C600 190 600 230 584 250 M600 150 C628 184 628 238 600 270" stroke="#8f3a28" stroke-width="2"/>
+</svg>
