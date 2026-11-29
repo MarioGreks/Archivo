@@ -4,7 +4,7 @@
 // Pie de la foto: "Versión X" si hay version; si no, nota (opcional) o dominio.
 // licencia: opcional, el nombre corto de la licencia del repositorio (MIT, GPL-3.0…); sale en la ficha.
 // Fecha de la última subida (la actualiza /subir-archivo); sale en el pie.
-window.ACTUALIZADO = "2026-11-28";
+window.ACTUALIZADO = "2026-11-29";
 window.PROYECTOS = [
   {
     tipo: "app", version: "1.0.1", plataformas: ["Android"],
