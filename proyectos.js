@@ -7,7 +7,7 @@
 window.ACTUALIZADO = "2026-11-30";
 window.PROYECTOS = [
   {
-    tipo: "app", version: "1.3.0", plataformas: ["Android"],
+    tipo: "app", version: "1.3.1", plataformas: ["Android"],
     titulo: "Al Gramo",
     resumen: "Planifica el menú de la semana, haz la lista de la compra al gramo con precios reales y comparte la nevera con tu familia.",
     estado: "En desarrollo", licencia: "MIT",
