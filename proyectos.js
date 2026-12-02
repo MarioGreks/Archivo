@@ -29,7 +29,7 @@ window.PROYECTOS = [
     ]
   },
   {
-    tipo: "app", version: "1.11.0", plataformas: ["Windows 10/11"],
+    tipo: "app", version: "1.11.1", plataformas: ["Windows 10/11"],
     titulo: "Netrunner Panel",
     resumen: "Despliega desde el borde un panel cyberpunk con agenda, correo, tiempo y notas; súmale widgets de escritorio y conexión con el móvil.",
     estado: "En desarrollo", licencia: "MIT",
