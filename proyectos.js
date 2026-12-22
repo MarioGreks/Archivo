@@ -4,12 +4,12 @@
 // Pie de la foto: "Versión X" si hay version; si no, nota (opcional) o dominio.
 // licencia: opcional, el nombre corto de la licencia del repositorio (MIT, GPL-3.0…); sale en la ficha.
 // Fecha de la última subida (la actualiza /subir-archivo); sale en el pie.
-window.ACTUALIZADO = "2026-12-03";
+window.ACTUALIZADO = "2026-12-22";
 window.PROYECTOS = [
   {
-    tipo: "app", version: "1.5.0", plataformas: ["Android"],
+    tipo: "app", version: "1.7.0", plataformas: ["Android"],
     titulo: "Al Gramo",
-    resumen: "Planifica el menú de la semana, haz la lista de la compra al gramo con precios reales y comparte la nevera con tu familia.",
+    resumen: "Planifica el menú de la semana, haz la lista al gramo con precios reales, lee los tickets y comparte nevera y gasto con tu familia.",
     estado: "En desarrollo", licencia: "MIT",
     imagen: "img/algramo.svg", guia: "guias/algramo.pdf",
     enlaces: [
